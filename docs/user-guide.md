@@ -36,4 +36,4 @@ Settings creates a consistent SQLite backup without stopping the database. Close
 - **Excel report fails**. Export a fresh XLSX from xStation and close it in Excel before importing.
 - **Ollama fails**. Check the local daemon on 127.0.0.1:11434 and verify the configured model is installed.
 - **CUDA unavailable**. Run the verification printed by the CUDA setup script on the target machine. You can continue using the baseline suite.
-- **Windows script blocked**. Run the included script in accordance with the machine's PowerShell execution policy, or create a Python virtual environment and run the documented CLI directly.
+- **Windows script blocked**. Run `install.cmd` for installation and `launch.cmd` to start QuantDesk. Both run in Command Prompt. If you are using an optional PowerShell setup feature, follow your machine's execution policy.

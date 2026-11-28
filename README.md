@@ -6,7 +6,7 @@ QuantDesk is a local PySide6 desktop application for market research, paper repl
 
 1. Extract the entire archive to a writable folder.
 2. Install Python 3.12 x64 with the Windows Python Launcher.
-3. Run `install.cmd`. You can also run `powershell -NoProfile -File .\setup.ps1`.
+3. Run `install.cmd`. This installer uses Windows Command Prompt and does not require running a PowerShell script.
 4. Run `launch.cmd`. In **Paper Trading**, select **Replay one bar per instrument** to step forward, or configure a scan interval in **Settings**.
 
 `setup.ps1 -EnableStartup` creates a shortcut in your Windows Startup folder. Remove that shortcut to disable startup. To enable XGBoost, run `.venv\Scripts\python.exe -m pip install -r requirements-xgboost.txt`. To enable the PyTorch CUDA suite on an RTX 5070 Ti, run `setup-cuda.ps1` after installing a compatible NVIDIA driver. It installs the CUDA 12.8 build and verifies a CUDA tensor operation. CPU research needs no GPU packages. Local summaries require Ollama and a locally installed model, defaulting to `qwen2.5:7b`. Set `QUANTDESK_OLLAMA_MODEL` to use another installed model.
