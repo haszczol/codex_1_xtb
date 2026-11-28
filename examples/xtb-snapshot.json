@@ -1,0 +1,11 @@
+{
+  "timestamp": "2000-01-01T00:00:00+00:00",
+  "currency": "USD",
+  "cash": "10000",
+  "equity": "10000",
+  "daily": "10000",
+  "weekly": "10000",
+  "peak": "10000",
+  "pending_orders_reviewed": true,
+  "positions": {}
+}

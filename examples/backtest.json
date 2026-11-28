@@ -1,0 +1,12 @@
+{
+  "capital": 100000,
+  "commission_bps": 3,
+  "spread_bps": 8,
+  "slippage_bps": 3,
+  "currency_conversion_bps": 0,
+  "financing_per_day": 0,
+  "latency": 1,
+  "liquidity": 0.01,
+  "periods_per_year": 252,
+  "corporate_actions": []
+}

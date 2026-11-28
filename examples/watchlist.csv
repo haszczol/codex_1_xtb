@@ -1,0 +1,5 @@
+symbol,category,exchange,currency,sector,enabled
+DEMO,Stock,Simulation,USD,Demo,true
+SPY,ETF,NYSE Arca,USD,Broad Market,false
+EURUSD,Forex,OTC,USD,FX,false
+XAUUSD,Gold,OTC,USD,Metals,false

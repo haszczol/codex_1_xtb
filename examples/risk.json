@@ -1,0 +1,12 @@
+{
+  "trade": "0.004",
+  "daily": "0.018",
+  "weekly": "0.035",
+  "drawdown": "0.07",
+  "positions": 4,
+  "instrument": "0.18",
+  "sector": "0.30",
+  "reward": "2",
+  "max_spread": "0.0075",
+  "max_participation": "0.008"
+}
